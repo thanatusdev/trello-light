@@ -11,7 +11,7 @@ COPY . .
 RUN npm run build
 
 # --- runtime: static files + /api reverse proxy -----------------------------
-FROM nginx:1.30-alpine AS runtime
+FROM nginx:1.31-alpine AS runtime
 
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY nginx/security-headers.conf /etc/nginx/snippets/security-headers.conf
